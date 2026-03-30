@@ -11,8 +11,8 @@ import SwiftData
 struct Appointment_SchedulerApp: App {
     var body: some Scene {
         WindowGroup {
-            AppointmentSchedulerView()
+            LoginView()
         }
-        .modelContainer(for: Appointment.self)
+        .modelContainer(for: [User.self, Appointment.self])
     }
 }
